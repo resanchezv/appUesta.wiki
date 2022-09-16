@@ -180,3 +180,13 @@ Salida | Redirección a la página de login
 </html>
 </body>
 </html>
+2.2.	Requerimientos no funcionales
+
+Disponibilidad 
+El sistema debe estar disponible 7/24. Y tener una alta disponibilidad al momento de empezar los eventos deportivos.
+
+Control de acceso
+No se podrá ingresar a la aplicación de no haber ingresado con usuario y contraseña.
+
+Desempeño
+La aplicación no debe demorarse más de 3 segundos a la hora de hacer las operaciones de CRUD
