@@ -103,7 +103,7 @@ REQAPPUESTA0008 | Apostar en eventos
 Propósito | El cliente puede apostar en los eventos activos
 Descripción | El cliente al ingresar a la pantalla de los eventos vigentes, mediante un botón podrá registrar su apuesta a uno de los equipos seleccionados.El dinero será descontado de la cuenta del cliente.
 Entrada | Equipo a apostarValor de apuestaBotón
-Salida | Visualización sus apuesta (nombre evento, fecha inicio, fecha fin, botón apostar)
+Salida | Visualización sus apuesta (nombre evento, fecha inicio, fecha fin, valor apostado)
 
 </div><br /></b><!--EndFragment-->
 
