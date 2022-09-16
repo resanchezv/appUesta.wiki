@@ -90,7 +90,7 @@ REQAPPUESTA0007 | Ver apuestas
 Propósito | El cliente puede ver las apuestas que están vigentes
 Descripción | El cliente al ingresar a la aplicación en la página de inicio puede ver los eventos que están vigentes en la fecha de inicio y hasta la fecha fin del mismo.
 Entrada | Botón
-Salida | Visualización de los eventos
+Salida | Visualización de los eventos (nombre, fecha inicio, fecha fin, botón apostar)
 
 </div><br /><br /></b><!--EndFragment-->
 
@@ -103,7 +103,7 @@ REQAPPUESTA0008 | Apostar en eventos
 Propósito | El cliente puede apostar en los eventos activos
 Descripción | El cliente al ingresar a la pantalla de los eventos vigentes, mediante un botón podrá registrar su apuesta a uno de los equipos seleccionados.El dinero será descontado de la cuenta del cliente.
 Entrada | Equipo a apostarValor de apuestaBotón
-Salida | Visualización sus apuesta
+Salida | Visualización sus apuesta (nombre evento, fecha inicio, fecha fin, botón apostar)
 
 </div><br /></b><!--EndFragment-->
 
@@ -116,7 +116,7 @@ REQAPPUESTA0009 | Visualizar apuestas
 Propósito | El cliente puede visualizar sus apuestas
 Descripción | El cliente podrá ver las apuestas que tiene asignadas. Donde podrá ver el estado de la apuesta. Activa: no ha terminado el juegoInactiva: finalizadaY podrá ver si gano o no en esta apuesta.
 Entrada | Botón
-Salida | Visualización sus apuestas
+Salida | Visualización sus apuestas (nombre evento, valor apostado, gano o perdío)
 
 </div></b><!--EndFragment-->
 <html>
