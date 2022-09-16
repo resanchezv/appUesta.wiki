@@ -9,7 +9,7 @@ Descripción | Se requiere una aplicación donde se pueda registrar los usuarios
 Entrada | Usuario ContraseñaCorreoCelularCuentaTipo de perfil
 Salida | Página de login de la aplicación
 
-</div><br /><br /><br /><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">2.2.</span><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span class="Apple-tab-span" style="white-space:pre;">	</span></span><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Requerimientos no funcionales</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
+</div><br /><br /><br /><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">2.2.</span><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span class="Apple-tab-span" style="white-space:pre;">	</span></span><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 
 
 
@@ -80,6 +80,94 @@ Entrada | Valor a cargarUsuario
 Salida | Registro del dinero
 
 </div><br /><br /></b><!--EndFragment-->
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-f7e775b4-7fff-b010-a56f-c951cbfe6b2f"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+REQAPPUESTA0007 | Ver apuestas
+-- | --
+Propósito | El cliente puede ver las apuestas que están vigentes
+Descripción | El cliente al ingresar a la aplicación en la página de inicio puede ver los eventos que están vigentes en la fecha de inicio y hasta la fecha fin del mismo.
+Entrada | Botón
+Salida | Visualización de los eventos
+
+</div><br /><br /></b><!--EndFragment-->
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-7132864b-7fff-efd2-6c74-a6953196222d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+REQAPPUESTA0008 | Apostar en eventos
+-- | --
+Propósito | El cliente puede apostar en los eventos activos
+Descripción | El cliente al ingresar a la pantalla de los eventos vigentes, mediante un botón podrá registrar su apuesta a uno de los equipos seleccionados.El dinero será descontado de la cuenta del cliente.
+Entrada | Equipo a apostarValor de apuestaBotón
+Salida | Visualización sus apuesta
+
+</div><br /></b><!--EndFragment-->
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-88057566-7fff-1f03-9eb2-e495deb3fd4e"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+REQAPPUESTA0009 | Visualizar apuestas
+-- | --
+Propósito | El cliente puede visualizar sus apuestas
+Descripción | El cliente podrá ver las apuestas que tiene asignadas. Donde podrá ver el estado de la apuesta. Activa: no ha terminado el juegoInactiva: finalizadaY podrá ver si gano o no en esta apuesta.
+Entrada | Botón
+Salida | Visualización sus apuestas
+
+</div></b><!--EndFragment-->
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-012d9718-7fff-411c-635b-558ac6f0b388"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+REQAPPUESTA0010 | Finalizar apuestas
+-- | --
+Propósito | El administrador deportivo podrá finalizar la apuesta una vez terminado el evento.
+Descripción | El administrador deportivo mediante un botón podrá finalizar el evento, solo si la fecha de finalización del evento ya se cumplió. haciendo el descuento o ingreso del dinero a los usuarios de la apuesta
+Entrada | Botón
+Salida | Descuento o ingreso del dinero
+
+</div><br /></b><!--EndFragment-->
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-db8f70dd-7fff-76d2-338d-a3d4f7ddd6b3"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+REQAPPUESTA0011 | Descargar ganancias
+-- | --
+Propósito | Los usuario pueden descargar el dinero que tengan en la cuenta
+Descripción | En la pantalla de descargar ganancias el usuario puede retirar el dinero que tenga en la cuenta, mediante un botón que ingresará el dinero a una cuenta registrada.
+Entrada | Botón
+Salida | Ganancias cargadas en la cuenta del usuario
+
+</div><br /></b><!--EndFragment-->
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-35aa8c16-7fff-a362-fb8c-3558ae04904c"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+REQAPPUESTA0012 | Salir de la App
+-- | --
+Propósito | Cerrar la aplicación
+Descripción | El cliente mediante un botón puede salir de la aplicación
+Entrada | Botón
+Salida | Redirección a la página de login
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
+</body>
+</html>
+</body>
+</html>
+</body>
+</html>
+</body>
+</html>
+</body>
+</html>
 </body>
 </html>
 </body>
