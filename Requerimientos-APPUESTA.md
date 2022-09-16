@@ -38,6 +38,54 @@ Entrada | Usuario
 Salida | Respectivo menú de acuerdo al perfil
 
 </div></b><!--EndFragment-->
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-577b3110-7fff-9f33-80b5-035a84f07ef3"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+REQAPPUESTA0004 | Validar Administrador
+-- | --
+Propósito | Se debe validar la aceptación de los usuarios que serán administradores de la aplicación
+Descripción | El usuario super administrador del sistema podrá aceptar o no a los usuarios administradores de eventos.
+Entrada | Usuario Perfil
+Salida | Aceptación o no de administrador
+
+</div><br /></b><!--EndFragment-->
+
+
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-84a15919-7fff-ee53-357e-934170509252"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+REQAPPUESTA0005 | Parametrizar eventos deportivos
+-- | --
+Propósito | crear eventos con sus respectivos datos para que el cliente pueda apostar en ellos.
+Descripción | Un administrador puede crear el evento deportivo junto con sus datos. para que los clientes puedan ver y apostar en una vigencia..El valor apostado debe ser igual a la multiplicación del precio de apuesta y la cantidad de jugadores, en cuyo caso el administrador deportivo deberá tener el valor disponible en su cuenta y se descontará de su cuenta.
+Entrada | Nombre eventoFecha eventoFecha Fin para apostarFecha finalización del eventoDescripción del eventoEquipo 1Equipo 2Precio de apuestaCantidad de jugadores Valor apostado
+Salida | Registro del evento
+
+</div><br /><br /></b><!--EndFragment-->
+
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dc1c9f45-7fff-209d-ed89-a48bdffa7839"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+REQAPPUESTA0006 | Cargar Dinero
+-- | --
+Propósito | El usuario pueda cargar el dinero con el que va a apostar
+Descripción | El usuario puede ingresar a la pantalla de cargar dinero y podrá depositar hasta 1.000.000 pesos.
+Entrada | Valor a cargarUsuario
+Salida | Registro del dinero
+
+</div><br /><br /></b><!--EndFragment-->
+</body>
+</html>
+</body>
+</html>
+</body>
+</html>
 </body>
 </html>
 </body>
