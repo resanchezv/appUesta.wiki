@@ -9,7 +9,7 @@ Descripción | Se requiere una aplicación donde se pueda registrar los usuarios
 Entrada | Usuario ContraseñaCorreoCelularCuentaTipo de perfil
 Salida | Página de login de la aplicación
 
-</div><br /><br /><br /><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">2.2.</span><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span class="Apple-tab-span" style="white-space:pre;">	</span></span><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
+</div><br class="Apple-interchange-newline"><!--EndFragment-->
 
 
 
