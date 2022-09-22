@@ -27,6 +27,6 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 2.  Ingresa el valor a cargar | 2.1.  El valor es mayor que 1.000.000 |
+| 2.  Ingresa el valor a cargar | 2.1.  El valor ingresado o el valor total que tiene cargado supera 1.000.000 |
 |  | 2.2. Mensaje en pantalla "No puede ingresar mas de 1.000.000"|
 |  | 2.3. Volver a la pantalla de cargar dinero |
