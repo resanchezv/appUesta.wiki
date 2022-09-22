@@ -1,16 +1,16 @@
-### Crear Cita
+### Registrar usuario
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Vinni - 17/03/2022 |
-| Nombre | Crear Cita |
-| Descripción | Crear una cita con los datos de nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita (Odontología, Medicina general y Medicina Pediátrica. ) |
-| Datos entrada| nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita |
-| Datos salida| N/A |
+| Autor | Ricardo Sánchez- 17/03/2022 |
+| Nombre | Registrar usuario |
+| Descripción | Se requiere que el usuario pueda registrarse como cliente o administrador deportivo.  |
+| Datos entrada| Usuario, Contraseña, Correo, Celular, Cuenta, Tipo de perfil |
+| Datos salida| Página de login de la aplicación |
 | Actor | usuario |
-| Requerimiento  base  |
-| Precondiciones  | N/A|
+| Requerimiento  base  | REQAPPUESTA0001 |
+| Precondiciones  | Que el usuario no exista en la app |
 | Postcondiciones | N/A |
 | Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)%7C)
 
@@ -18,11 +18,10 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que la fecha de nacimiento menor a hoy|
-| | 5. Validar la fecha de cita sea mayor a hoy|
-| | 6. Validar el tipo de fecha según la edad
+| 1.  ingresa los datos  |  |
+| 2.  da click al botón "Registrar"| 3. Valida la información en la BD  |
+| | 4. Crea el usuario |
+| | 5. Devuelve a la página de login |
 ## Excepciones
 
 | Paso | Solución|
