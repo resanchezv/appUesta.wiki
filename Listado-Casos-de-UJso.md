@@ -2,7 +2,7 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-registrar-usuario) | Registrar usuario.   | [x] Alta [] Media  [] Baja |
+| [CU01](CU01-registrar-usuario) | Registrar usuario.   | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul> |
 | [CU02](CU02-ingresar-aplicacion) | Ingresar a la aplicación.   | [] Alta [x] Media  [] Baja|
 | [CU03](CU03-validar-administrador) | Validar Administrador.   | [] Alta [x] Media  [] Baja|
 | [CU04](CU04-parametrizar-evento) | Parametrizar eventos deportivos.   | [x] Alta [] Media  [] Baja|
