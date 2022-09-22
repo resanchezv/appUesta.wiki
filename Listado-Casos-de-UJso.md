@@ -1,0 +1,17 @@
+### Listado general de casos de uso. 
+
+| Código| Nombre corto | Prioridad | 
+|-------------------------|---------------|-------------------------|
+| [CU01](CU01-registrar-usuario) | Registrar usuario.   | [x] Alta [] Media  [] Baja |
+| [CU02](CU02-ingresar-aplicacion) | Ingresar a la aplicación.   | [] Alta [x] Media  [] Baja|
+| [CU03](CU03-validar-administrador) | Validar Administrador.   | [] Alta [x] Media  [] Baja|
+| [CU04](CU04-parametrizar-evento) | Parametrizar eventos deportivos.   | [x] Alta [] Media  [] Baja|
+| [CU05](CU05-cargar-dinero) | Cargar Dinero.   | [] Alta [x] Media  [] Baja|
+| [CU06](CU06-ver-apuestas) | Ver apuestas.   | [] Alta [] Media  [x] Baja|
+| [CU07](CU07-apostar) | Apostar en eventos.   | [x] Alta [] Media  [] Baja|
+| [CU08](CU08-mis-apuestas) | Visualizar mis apuestas.   | [] Alta [] Media  [x] Baja|
+| [CU09](CU09-finalizar-apuesta) | Finalizar apuestas.   | [x] Alta [] Media  [] Baja|
+| [CU10](CU10-descargar-ganancias) | Descargar ganancias.   | [] Alta [x] Media  [] Baja|
+| [CU11](CU11-salir-aplicacion) | Salir de la aplicación.   | [] Alta [] Media  [x] Baja|
+
+
