@@ -9,7 +9,7 @@
 | Datos entrada| N/A |
 | Datos salida| Descuento o ingreso del dinero|
 | Actor | Cliente - Administrador deportivo |
-| Requerimiento  base  | REQAPPUESTA0009 |
+| Requerimiento  base  | REQAPPUESTA0010 |
 | Precondiciones  | Debe existir un evento finalizado |
 | Postcondiciones | N/A |
 | Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)%7C)
