@@ -12,7 +12,7 @@
 | Requerimiento  base  | REQAPPUESTA0004 |
 | Precondiciones  | Usuarios administradores deportivos pendientes por validar |
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)%7C)
+| Mockup| ![mockupmedicos](https://github.com/resanchezv/appUesta/blob/559782aa7d1a762fe316f128ddb1908794172cdc/validar_administrador.png)
 
 ## Flujo
 
