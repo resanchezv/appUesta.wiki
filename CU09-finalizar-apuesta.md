@@ -12,7 +12,7 @@
 | Requerimiento  base  | REQAPPUESTA0010 |
 | Precondiciones  | Debe existir un evento finalizado |
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)%7C)
+| Mockup| ![mockupmedicos](https://github.com/resanchezv/appUesta/blob/84b7c35a860a09742647bf4035894a0598355790/finalizar.png)
 
 ## Flujo
 
@@ -26,6 +26,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear cita|
+| 3.  Da click al botón “finalizar”  | 3.1. No ha finalizado el evento  |
+|  | 3.2. Mensaje en pantalla "Todavia no ha finalizado el evento"|
