@@ -12,7 +12,7 @@
 | Requerimiento  base  | REQAPPUESTA0006 |
 | Precondiciones  | N/A |
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)%7C)
+| Mockup| ![mockupmedicos](https://github.com/resanchezv/appUesta/blob/207533981258f66d22227ed6231b4beb05f853cb/cargar_dinmero.png)
 
 ## Flujo
 
