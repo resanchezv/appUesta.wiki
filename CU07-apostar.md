@@ -12,7 +12,7 @@
 | Requerimiento  base  | REQAPPUESTA0008 |
 | Precondiciones  | N/A |
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)%7C)
+| Mockup| ![mockupmedicos](https://github.com/resanchezv/appUesta/blob/dfc7ded78fc16006a738c48d7182145aab44f051/apostar.png)
 
 ## Flujo
 
