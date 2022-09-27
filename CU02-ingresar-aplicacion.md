@@ -12,7 +12,7 @@
 | Requerimiento  base  | REQAPPUESTA0002 |
 | Precondiciones  | Existencia del usuario en la BD |
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)%7C)
+| Mockup| ![mockupmedicos](https://github.com/resanchezv/appUesta/blob/54d3db502d8b199263f499affab628e1e2bc38f2/ingresar_aplicacion.png)
 
 ## Flujo
 
@@ -26,6 +26,12 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear cita|
+| 2. da click al botón "Ingresar" | 2.1. No existe el usuario|
+|  | 2.2. Mensaje en pantalla "No existe el usuario"|
+
+
+| Paso | Solución|
+| -----| ---- |
+| 2. da click al botón "Ingresar" | 3. Valida que el usuario esté creado |
+|  | 4. Valida que la contraseña sea correcta |
+|  | 4.1. Mensaje en pantalla "Contraseña incorrecta"|
