@@ -12,7 +12,7 @@
 | Requerimiento  base  | REQAPPUESTA0011 |
 | Precondiciones  | Debe tener dinero en la cuenta |
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)%7C)
+| Mockup| ![mockupmedicos](https://github.com/resanchezv/appUesta/blob/cdf26105e91d2620cf1a6192f9f26804b9d26fdd/descargar.png)
 
 ## Flujo
 
@@ -27,6 +27,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear cita|
+| 3. Dar click al botón “descargar | 3.1. No tiene disponible  |
+|  | 3.2. Mensaje en pantalla "No tiene ese dinero lo maximo que puede retirar es $ 00"|
