@@ -12,7 +12,7 @@
 | Requerimiento  base  | REQAPPUESTA0005 |
 | Precondiciones  | El usuario debe ser administrador deportivo |
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)%7C)
+| Mockup| ![mockupmedicos](https://github.com/resanchezv/appUesta/blob/9f525da5c422178f2e60722eca5f8e4fd849cebb/crear_evento.png)
 
 ## Flujo
 
