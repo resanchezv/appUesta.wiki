@@ -12,7 +12,7 @@
 | Requerimiento  base  | REQAPPUESTA0001 |
 | Precondiciones  | Que el usuario no exista en la app |
 | Postcondiciones | N/A |
-| Mockup| ![logo](https://github.com/resanchezv/appUesta/blob/main/logo.PNG)
+| Mockup| ![logo](https://github.com/resanchezv/appUesta/blob/04a32853ffc532a62b80af9ff9818bda5334c395/registrar_usuario.png)
 
 ## Flujo
 
