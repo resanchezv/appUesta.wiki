@@ -24,6 +24,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear cita|
+| 1.  Ingresa a la opción de "Validar usuarios" | 2. No hay datos para mostrar.  |
+|  | 2.2. Mensaje en pantalla "Datos vacíos"|
