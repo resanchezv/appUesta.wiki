@@ -30,7 +30,7 @@ Salida | Página de inicio de la aplicación
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-e20141ca-7fff-c84f-e599-1b9de4ccc583"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-REQAPPUESTA0003 | Clasificar usuarios
+REQAPPUESTA0003 | Clasificar usuarios (no se hace)
 -- | --
 Propósito | Los usuarios deben clasificarse en dos, administrador de eventos y cliente.
 Descripción | Si el perfil es admin: podrá configurar los eventos a los cuales se pueden acceder.Si el perfil es cliente: podrá apostar en cualquiera de los eventos presentes, pero no podrá crear eventos deportivos.La aplicación debe contar con un usuario super administrador del sistema
