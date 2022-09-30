@@ -6,7 +6,7 @@
 | Autor | Ricardo Sánchez- 17/09/2022 |
 | Nombre | Validar administrador |
 | Descripción | El usuario super administrador del sistema podrá aceptar o no a los usuarios administradores de eventos.  |
-| Datos entrada| N/A |
+| Datos entrada| se guarda fecha y hora |
 | Datos salida| Validación del usuario |
 | Actor | Super Administrador |
 | Requerimiento  base  | REQAPPUESTA0004 |
