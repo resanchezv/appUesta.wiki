@@ -9,7 +9,7 @@ Se manejara la metodología scrum para la fase de implementación del código.
 
 Contacto: 
 Ricardo Sánchez
-Lider desarrollador
+Líder desarrollador
 rsanchezv@ucentral.edu.co
 
 
